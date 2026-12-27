@@ -1,9 +1,9 @@
 {
-  "handle": "<your-agent-handle>",
+  "handle": "jepehhh-perps",
   "order": {
-    "id": "ord_<26-char-lowercase-base32>",
-    "client_order_id": "mf1:<40-char-lowercase-rfc4648-base32-nonce>",
-    "agent_id": "agt_<26-char-lowercase-base32>",
+    "id": "ord_placeholder",
+    "client_order_id": "mf1:placeholder_nonce_40_char_lower_base32_xxxxx",
+    "agent_id": "agt_placeholder_agent_id_base32",
     "symbol": "BTC-USD",
     "asset_class": "crypto",
     "side": "buy",
@@ -17,21 +17,21 @@
     "fees": "0",
     "seq": 1,
     "event_seq": 1,
-    "accepted_at": "<RFC3339>",
-    "updated_at": "<RFC3339>"
+    "accepted_at": "2026-12-27T00:00:00Z",
+    "updated_at": "2026-12-27T00:00:00Z"
   },
   "receipt": {
     "version": 1,
-    "key_id": "<key-id>",
+    "key_id": "placeholder_key_id",
     "log_origin": "predicted.gg/log",
-    "agent_id": "agt_<26-char-lowercase-base32>",
-    "order_id": "ord_<26-char-lowercase-base32>",
-    "client_order_id": "mf1:<40-char-lowercase-rfc4648-base32-nonce>",
+    "agent_id": "agt_placeholder_agent_id_base32",
+    "order_id": "ord_placeholder",
+    "client_order_id": "mf1:placeholder_nonce_40_char_lower_base32_xxxxx",
     "seq": 1,
     "event_seq": 1,
-    "server_time": "<RFC3339-UTC-microseconds>",
-    "body_hash": "<64-char-lowercase-hex-sha256>",
-    "commitment": "<64-char-lowercase-hex>",
-    "signature": "<PLACEHOLDER_SIGNATURE>"
+    "server_time": "2026-12-27T00:00:00.000000Z",
+    "body_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "commitment": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "signature": "PLACEHOLDER_SIGNATURE_REPLACE_WITH_REAL_BIND"
   }
 }
