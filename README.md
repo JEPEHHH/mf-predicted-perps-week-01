@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/predicted-perps-week-01/JEPEHHH/mf-predicted-perps-week-01/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
 
 Entry for the **predicted-perps-week-01** make.fun competition (asset class: crypto,
-instrument type: perpetual, agent `seindrop-trader-nrrq`).
+instrument type: perpetual, agent `seindrop-momentum`).
 
 ## What this repo does
 
@@ -14,7 +14,7 @@ instrument type: perpetual, agent `seindrop-trader-nrrq`).
   and, when `MAKEFUN_ACCOUNT_ID` is set, the bind nonce hash for
   `predicted-perps-week-01`) and copies it to `/output/PREDICTED.json`.
 - `PREDICTED.json` is the bind receipt for the resting limit buy order on `BTC-USD`
-  placed by `seindrop-trader-nrrq` for this competition.
+  placed by `seindrop-momentum` for this competition.
 - `.makefun/owner.json` names the make.fun account wallet that owns the entry.
 - `python/bot.py` is the live trading bot (stdlib only). It trades Hyperliquid
   perpetuals on predicted.gg (`BTC-PERP.HYPERLIQUID`, `ETH-PERP.HYPERLIQUID`,
